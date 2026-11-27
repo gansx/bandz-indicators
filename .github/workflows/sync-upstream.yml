@@ -44,7 +44,7 @@ jobs:
       - name: Add upstream remote
         run: |
           git remote add upstream https://github.com/samuelharting/bandz-indicators.git 2>/dev/null || true
-          git fetch upstream main --force
+          git fetch upstream main:refs/remotes/upstream/main --force
           if [ "${{ inputs.sync_tags }}" != "false" ]; then
             git fetch upstream --tags --force || true
           fi
